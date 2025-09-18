@@ -18,7 +18,7 @@ This is a Node.js backend using Express.js to receive data from the easy-loan-lo
    DB_USER=root
    DB_PASSWORD=yourpassword
    DB_NAME=easy_loan_log
-   PORT=3001
+   PORT=3000
    ```
 3. Start the server:
    ```bash
