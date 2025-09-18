@@ -1,5 +1,0 @@
-const cors = require('cors');
-app.use(cors({
-  origin: 'http://localhost:5173', // หรือพอร์ตที่ frontend ของคุณรันอยู่
-  credentials: true
-}));
