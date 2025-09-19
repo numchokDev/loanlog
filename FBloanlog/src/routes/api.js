@@ -10,6 +10,7 @@ router.get('/debtors', debtorController.getAllDebtors);
 router.post('/debtors', debtorController.createDebtor);
 
 // Loan routes
+router.get('/loans/debtor/:id', loanController.getLoansByDebtorId);
 router.get('/loans', loanController.getAllLoans);
 router.post('/loans', loanController.createLoan);
 

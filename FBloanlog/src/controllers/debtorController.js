@@ -24,6 +24,7 @@ exports.getAllDebtors = async (req, res) => {
 
 exports.getDebtorById = async (req, res) => {
   const { id } = req.params;
+  console.log(id);
   try {
     const [rows] = await pool.execute('SELECT * FROM debtor WHERE id = ?', [id]);
     if (rows.length === 0) {
